@@ -1,0 +1,18 @@
+# Binaries and build outputs
+bin/
+dist/
+
+# Test and coverage artifacts
+coverage.out
+*.test
+
+# OS-specific binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Logs and temporary files
+*.log
+*.out
